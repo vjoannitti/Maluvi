@@ -41,6 +41,9 @@ a:focus-visible {
   .mobile-menu {
     display: none !important;
   }
+  .product-grid {
+    grid-template-columns: 360px 1fr !important;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

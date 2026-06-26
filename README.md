@@ -2,6 +2,18 @@
 
 Site da Maluvi Store: blog + materiais escolares + ebooks de resumo.
 
+## Estrutura de pastas
+
+```
+src/
+  components/   -> peças reutilizáveis (Header, Footer, etc.)
+  pages/        -> cada página do site (Home, Produto)
+  data/         -> os produtos, ebooks e posts de exemplo
+  App.jsx       -> organiza as rotas (qual página abre em cada link)
+  main.jsx      -> ponto de entrada do React
+  index.css     -> estilos globais e responsividade
+```
+
 ## Como rodar localmente
 
 ```
