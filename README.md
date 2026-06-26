@@ -1,0 +1,20 @@
+# Maluvi Store
+
+Site da Maluvi Store: blog + materiais escolares + ebooks de resumo.
+
+## Como rodar localmente
+
+```
+npm install
+npm run dev
+```
+
+## Como subir na Vercel (gratuito)
+
+1. Crie uma conta em vercel.com (pode usar login do GitHub)
+2. Suba esta pasta para um repositório no GitHub
+3. Na Vercel, clique em "Add New Project" e importe o repositório
+4. A Vercel detecta automaticamente que é um projeto Vite — não precisa configurar nada
+5. Clique em Deploy
+
+O site fica disponível em um endereço gratuito tipo `maluvi-store.vercel.app`.

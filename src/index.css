@@ -1,0 +1,50 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: #c9667a !important;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #c9667a;
+  outline-offset: 2px;
+}
+
+.mobile-menu-btn {
+  display: flex;
+}
+
+.mobile-menu {
+  display: flex;
+}
+
+@media (min-width: 720px) {
+  .desktop-nav {
+    display: flex !important;
+    gap: 32px;
+  }
+  .mobile-menu-btn {
+    display: none !important;
+  }
+  .mobile-menu {
+    display: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
